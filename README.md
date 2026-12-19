@@ -8,7 +8,7 @@ This is a simple Spotify player widget built with Electron. It displays current 
 - Display current track information.
 - Controls Spotify playback (play, pause, next, previous).
 - Includes a progress bar to track the playback progress of the song.
-- Displays selected colors from the album art of the currently playing song.
+- Displays selected colors from the album art of the currently playing song
 
 ### Screenshots
 
